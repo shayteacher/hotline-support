@@ -1,0 +1,50 @@
+/* ============================================================
+   CARDS.CSS — simple trigger cards that open the big modal
+   ============================================================ */
+
+.trigger-card {
+  background: var(--bg-card);
+  border: 2px solid var(--border-bright);
+  border-radius: 14px;
+  padding: var(--gap-lg) var(--gap-md);
+  cursor: pointer;
+  font-family: inherit;
+  color: inherit;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  min-height: 160px;
+  justify-content: space-between;
+  transition: border-color var(--transition), transform var(--transition), box-shadow var(--transition);
+}
+
+.trigger-card:hover,
+.trigger-card:focus-visible {
+  border-color: var(--neon-blue);
+  box-shadow: var(--glow-blue);
+  transform: translateY(-2px);
+}
+
+.trigger-card:focus-visible { outline: none; }
+
+.trigger-card--game:hover,
+.trigger-card--game:focus-visible {
+  border-color: var(--neon-purple);
+  box-shadow: 0 0 24px rgba(192,132,252,0.45);
+}
+
+.card-check {
+  font-family: var(--font-condensed);
+  font-size: var(--size-lg);
+  color: var(--text-muted);
+  font-weight: 800;
+}
+
+.card-num {
+  font-family: var(--font-display);
+  font-size: var(--size-lg);
+  letter-spacing: 1px;
+  color: var(--text-primary);
+  line-height: 1.05;
+}

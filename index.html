@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hotline Support — Make It Yours</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;600;700&family=Barlow+Condensed:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/cards.css" />
+  <link rel="stylesheet" href="css/modal.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       HEADER
+  ============================================================ -->
+  <header id="page-header">
+    <div class="header-inner">
+      <div class="header-eyebrow">The Hotline &mdash; Day 2</div>
+      <h1 class="header-title">Make It Yours</h1>
+      <p class="header-sub">Tap a box. See how to level it up.</p>
+    </div>
+  </header>
+
+
+  <!-- ============================================================
+       CARD GRID — 7 stretch goal cards, each opens a big modal
+  ============================================================ -->
+  <main id="card-grid">
+
+    <button class="trigger-card" data-modal="name">
+      <div class="card-check">[ ]</div>
+      <div class="card-num">Podcast Name</div>
+    </button>
+
+    <button class="trigger-card" data-modal="names">
+      <div class="card-check">[ ]</div>
+      <div class="card-num">Host Stage Names</div>
+    </button>
+
+    <button class="trigger-card" data-modal="tagline">
+      <div class="card-check">[ ]</div>
+      <div class="card-num">Station Tagline</div>
+    </button>
+
+    <button class="trigger-card trigger-card--game" data-modal="sound">
+      <div class="card-check">[ ]</div>
+      <div class="card-num">Opening Sound</div>
+    </button>
+
+    <button class="trigger-card" data-modal="logo">
+      <div class="card-check">[ ]</div>
+      <div class="card-num">Logo Sketch</div>
+    </button>
+
+    <button class="trigger-card" data-modal="caller">
+      <div class="card-check">[ ]</div>
+      <div class="card-num">Caller Question</div>
+    </button>
+
+    <button class="trigger-card" data-modal="backup">
+      <div class="card-check">[ ]</div>
+      <div class="card-num">Backup Topic</div>
+    </button>
+
+  </main>
+
+
+  <!-- ============================================================
+       MODAL OVERLAY — one shared shell, content swapped by JS
+  ============================================================ -->
+  <div class="modal-overlay hidden" id="modal-overlay">
+    <div class="modal-shell" id="modal-shell">
+      <button class="modal-close" id="modal-close" aria-label="Close">&times;</button>
+      <div class="modal-content" id="modal-content">
+        <!-- Injected by modal.js -->
+      </div>
+    </div>
+  </div>
+
+
+  <script src="js/modal-content.js"></script>
+  <script src="js/modal.js"></script>
+</body>
+</html>
